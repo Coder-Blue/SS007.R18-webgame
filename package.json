@@ -41,22 +41,22 @@
   "devDependencies": {
     "@iconify-json/lucide": "1.2.157",
     "@iconify-json/tabler": "1.2.46",
-    "@oxlint/plugins": "1.94.0",
+    "@oxlint/plugins": "1.95.0",
     "@playwright/test": "^1.65.1",
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.2",
     "@types/three": "^0.187.0",
-    "@vitest/coverage-v8": "^5.1.1",
-    "lefthook": "2.2.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "lefthook": "2.2.4",
     "nitro": "^3.0.260903-beta",
     "oxfmt": "^0.79.0",
     "oxlint": "1.94.0",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.4.2"
 }
