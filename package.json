@@ -42,7 +42,7 @@
     "@iconify-json/lucide": "1.2.157",
     "@iconify-json/tabler": "1.2.46",
     "@oxlint/plugins": "1.94.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.2",
